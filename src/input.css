@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Opsional: Kustomisasi tema langsung di CSS */
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --color-brand: #0284c7;
+}
