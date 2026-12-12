@@ -3,9 +3,6 @@
 /* Opsional: Kustomisasi tema langsung di CSS */
 @theme {
   --font-sans: "Inter", sans-serif;
-  --color-brand: #0284c7;
-}
-
-@theme {
   --font-serif: "Fraunces", Georgia, serif;
+  --color-brand: #0284c7;
 }
