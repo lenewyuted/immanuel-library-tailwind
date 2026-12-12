@@ -9,14 +9,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,700&display=swap" rel="stylesheet">
-
-    <style>
-        @import "tailwindcss";
-
-        @theme {
-            --font-serif: "Fraunces", Georgia, serif;
-        }
-    </style>
 </head>
 
 <body class="bg-[#F5F2E7] text-[#1c2421]">
@@ -30,9 +22,9 @@
             </div>
         </div>
         <div class="grid grid-cols-3 text-[14px] font-medium">
-            <div class="pl-[12px] text-[#2d5f50]">Beranda</div>
-            <div class="text-[#66695a]">Katalog Buku</div>
-            <div class="text-[#66695a]">Penulis</div>
+            <div class="pl-[12px] text-[#2d5f50] text-right">Beranda</div>
+            <div class="text-[#66695a] text-center">Katalog Buku</div>
+            <div class="text-[#66695a] text-left">Penulis</div>
         </div>
         <div class="grid grid-cols-2">
             <div></div>
