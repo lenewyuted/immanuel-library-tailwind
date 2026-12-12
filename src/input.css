@@ -6,3 +6,16 @@
   --font-serif: "Fraunces", Georgia, serif;
   --color-brand: #0284c7;
 }
+
+@utility text-immalib-green-cyan {
+  color: #2d5f50;
+}
+
+@utility bg-immalib-green-cyan {
+  background-color: #2d5f50;
+}
+
+@utility border-immalib-green-cyan {
+  border: 1px solid #2d5f50;
+}
+

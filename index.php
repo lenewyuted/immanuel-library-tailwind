@@ -22,7 +22,7 @@
             </div>
         </div>
         <div class="grid grid-cols-3 text-[14px] font-medium">
-            <div class="pl-[12px] text-[#2d5f50] text-right">Beranda</div>
+            <div class="pl-[12px] text-color-immalib-green-cyan text-right">Beranda</div>
             <div class="text-[#66695a] text-center">Katalog Buku</div>
             <div class="text-[#66695a] text-left">Penulis</div>
         </div>
@@ -30,10 +30,10 @@
             <div></div>
             <div class="grid grid-cols-2 pl-[56px] text-[13px] font-bold mt-[-6px]">
                 <div class="text-right">
-                    <button class="border border-[#2d5f50] text-[#2d5f50] rounded-[4px] w-[68px] h-[32px]">Masuk</button>
+                    <button class="border border-immalib-green-cyan text-immalib-green-cyan rounded-[4px] w-[68px] h-[32px]">Masuk</button>
                 </div>
                 <div class="text-left pl-[12px]">
-                    <button class="bg-[#2d5f50] text-white rounded-[4px] w-[68px] h-[32px]">Daftar</button>
+                    <button class="bg-immalib-green-cyan text-white rounded-[4px] w-[68px] h-[32px]">Daftar</button>
                 </div>
             </div>
         </div>
@@ -41,20 +41,20 @@
 
     <div class="grid grid-cols-2 px-34 py-[70px] items-center">
         <div class="pr-[30px]">
-            <div class="inline-block border-y border-[#2d5f50] py-[4px] mb-[20px]">
-                <h5 class="text-[11px] tracking-[2px] text-[#2d5f50] font-mono">SISTEM MANAJEMEN PERPUSTAKAAN</h5>
+            <div class="inline-block border-y border-immalib-green-cyan py-[4px] mb-[20px]">
+                <h5 class="text-[11px] tracking-[2px] text-color-immalib-green-cyan font-mono">SISTEM MANAJEMEN PERPUSTAKAAN</h5>
             </div>
             <h1 class="font-serif text-[44px] font-bold leading-[1.15] mb-[20px]">
-                Kelola Koleksi Buku Sekolah <span class="italic text-[#2d5f50]">Lebih Rapi & Modern</span>
+                Kelola Koleksi Buku Sekolah <span class="italic text-immalib-green-cyan">Lebih Rapi & Modern</span>
             </h1>
             <p class="text-[14px] text-[#66695a] leading-[1.6] mb-[28px]">
                 Perpustakaan Digital membantu murid dan staf mencatat, meminjam, dan mengelola koleksi buku secara terpusat, cepat, dan mudah diakses kapan saja.
             </p>
             <div class="flex gap-[12px] text-[13px]">
-                <button class="bg-[#2d5f50] text-white px-[20px] py-[10px] rounded-[4px]">
+                <button class="bg-immalib-green-cyan text-white px-[20px] py-[10px] rounded-[4px]">
                     Masuk ke Akun
                 </button>
-                <button class="border border-[#2d5f50] text-[#2d5f50] px-[20px] py-[10px] rounded-[4px]">
+                <button class="border border-immalib-green-cyan text-immalib-green-cyan px-[20px] py-[10px] rounded-[4px]">
                     Lihat Katalog Buku
                 </button>
             </div>
@@ -90,7 +90,7 @@
         </div>
         <div class="grid grid-cols-3 gap-[24px]">
             <div class="border border-[#E6E0D0] rounded-[6px] p-[28px]">
-                <div class="w-[38px] h-[38px] bg-[#EAE2CC] text-[#2d5f50] rounded-[4px] flex items-center justify-center mb-[18px]">
+                <div class="w-[38px] h-[38px] bg-[#EAE2CC] text-immalib-green-cyan rounded-[4px] flex items-center justify-center mb-[18px]">
                     <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 19.5A2.5 2.5 0 0 0 6.5 22H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15z" />
                     </svg>
@@ -101,7 +101,7 @@
                 </p>
             </div>
             <div class="border border-[#E6E0D0] rounded-[6px] p-[28px]">
-                <div class="w-[38px] h-[38px] bg-[#EAE2CC] text-[#2d5f50] rounded-[4px] flex items-center justify-center mb-[18px]">
+                <div class="w-[38px] h-[38px] bg-[#EAE2CC] text-immalib-green-cyan rounded-[4px] flex items-center justify-center mb-[18px]">
                     <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L6.832 19.82a4.5 4.5 0 01-1.897 1.13l-2.685.8.8-2.685a4.5 4.5 0 011.13-1.897L16.863 4.487zm0 0L19.5 7.125" />
                     </svg>
@@ -112,7 +112,7 @@
                 </p>
             </div>
             <div class="border border-[#E6E0D0] rounded-[6px] p-[28px]">
-                <div class="w-[38px] h-[38px] bg-[#EAE2CC] text-[#2d5f50] rounded-[4px] flex items-center justify-center mb-[18px]">
+                <div class="w-[38px] h-[38px] bg-[#EAE2CC] text-immalib-green-cyan rounded-[4px] flex items-center justify-center mb-[18px]">
                     <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z" />
                     </svg>
